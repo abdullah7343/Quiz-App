@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body class="min-h-screen bg-slate-100 text-slate-900">
+
+  <!-- ================= HEADER ================= -->
+  <header id="header" class=" bg-white">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
+
+      <h1 class="text-2xl font-bold">
+        Quiz App
+      </h1>
+
+      <button
+        id="theme-btn"
+        class="rounded-lg bg-slate-300 px-4 py-2 text-sm font-medium hover:bg-slate-400"
+      >
+        Theme
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ================= MAIN ================= -->
+  <main class="mx-auto max-w-3xl px-4 py-8">
+
+
+    <!-- ================= QUIZ CARD ================= -->
+    <section
+      id="quiz-screen"
+      class="rounded-2xl bg-white p-6 shadow-sm"
+    >
+
+      <!-- Category + Question Number -->
+      <div class="mb-5 flex items-center justify-between">
+
+        <span
+          id="category"
+          class="rounded-full bg-blue-100 px-3 py-1 text-sm font-medium text-blue-700"
+        >
+          JavaScript
+        </span>
+
+        <span
+          id="question-number"
+          class="text-sm font-medium text-slate-500"
+        >
+          Question 1 of 10
+        </span>
+
+      </div>
+
+
+      <!-- Progress Bar -->
+      <div class="mb-6">
+
+        <div class="mb-2 flex justify-between text-sm">
+          <span class="text-slate-500">Progress</span>
+
+          <span id="progress-text" class="font-medium">
+            10%
+          </span>
+        </div>
+
+        <div class="h-2 w-full rounded-full bg-slate-200">
+
+          <div
+            id="progress-bar"
+            class="h-full  rounded-full bg-blue-600"
+          ></div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Question -->
+      <div class="mb-6">
+
+        <h2
+          id="question"
+          class="text-2xl font-bold"
+        >
+          Which keyword is used to declare a variable in JavaScript?
+        </h2>
+
+      </div>
+
+
+      <!-- Answer Options -->
+      <div id="answers" class="space-y-3">
+
+        <button
+          class="answer-option w-full rounded-xl border border-slate-300 p-4 text-left transition hover:border-blue-500 hover:bg-blue-100"
+        >
+        <span class="font-medium">A.</span>
+          let
+        </button>
+
+        <button
+          class="answer-option w-full rounded-xl border border-slate-300 p-4 text-left transition hover:border-blue-500 hover:bg-blue-100"
+        >
+          <span class="font-medium">B.</span>
+          variable
+        </button>
+
+        <button
+          class="answer-option w-full rounded-xl border border-slate-300 p-4 text-left transition hover:border-blue-500 hover:bg-blue-100"
+        >
+          <span class="font-medium">C.</span>
+          define
+        </button>
+
+        <button
+          class="answer-option w-full rounded-xl border border-slate-300 p-4 text-left transition hover:border-blue-500 hover:bg-blue-100"
+        >
+          <span class="font-medium">D.</span>
+          declare
+        </button>
+
+      </div>
+
+
+      <!-- Timer + Next Button -->
+      <div class="mt-6 flex items-center justify-between">
+
+        <!-- Previous Button -->
+        <button id="previous-btn" class="rounded-lg bg-green-500 px-5 py-3 font-semibold text-white hover:bg-green-600"> 
+          ← Previous 
+        </button>
+
+        <div
+          id="timer"
+          class=" rounded-lg bg-slate-100 px-4 py-2 font-semibold">
+          ⏱ 45s
+        </div>
+
+        <button
+          id="next-btn"
+          class="rounded-lg bg-green-500 px-7 py-3 font-semibold text-white hover:bg-green-600"
+        >
+          Next
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= RESULT SCREEN ================= -->
+    <section
+      id="result-screen"
+      class="mt-6 hidden rounded-2xl bg-white p-8 text-center shadow-sm"
+    >
+
+      <h2 class="mb-3 text-3xl font-bold">
+        Quiz Completed 🎉
+      </h2>
+
+      <p class="mb-6 text-slate-500">
+        Here is your final result
+      </p>
+
+
+      <!-- Score -->
+      <div class="mb-6">
+
+        <p class="text-sm text-slate-500">
+          Your Score
+        </p>
+
+        <p
+          id="final-score"
+          class="text-5xl font-bold text-blue-600"
+        >
+          8 / 10
+        </p>
+
+      </div>
+
+
+      <!-- Percentage -->
+      <div class="mb-8">
+
+        <p class="text-sm text-slate-500">
+          Percentage
+        </p>
+
+        <p
+          id="percentage"
+          class="text-2xl font-bold"
+        >
+          80%
+        </p>
+
+      </div>
+
+
+      <!-- Restart -->
+      <button
+        id="restart-btn"
+        class="rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700"
+      >
+        Restart Quiz
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <script type="module" src="/src/app.js"></script>
+
+</body>
+</html>
